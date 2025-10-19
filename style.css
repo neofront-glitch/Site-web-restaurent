@@ -1,0 +1,765 @@
+:root {
+    --background-color: #fff;
+    --text-color: #000;
+    --primary-color: #ffbb00;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: rgb(255, 255, 255);
+}
+
+header {
+    position: fixed;
+    width: 90%;
+    height: 60px;
+    top: 20px;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: auto;
+    border: 3px solid var(--primary-color);
+    border-radius: 20px;
+    box-shadow: 3px 3px 5px black;
+    background: var(--background-color);
+}
+
+
+header nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+header nav ul {
+    display: flex;
+}
+
+header nav ul li {
+    list-style: none;
+}
+
+header nav ul li a {
+    margin-left: 20px;
+    font-size: 1.2rem;
+    text-decoration: none;
+    color: var(--text-color);
+}
+
+header nav .reservbtn {
+    text-decoration: none;
+    color: var(--text-color);
+    font-size: 1rem;
+    margin-left: 30px;
+    padding: 10px;
+    border-radius: 25px;
+    background: var(--primary-color);
+}
+
+/* Hero Section style ////////////// */
+.Hero {
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    width: 90%;
+    height: 100vh;
+    margin: auto;
+}
+
+.Hero .hero-container1 {
+    width: 40%;
+    height: 80%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.Hero .hero-container2 {
+    width: 60%;
+    height: 80%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.Hero .hero-container1 .hero-info {
+    margin: 20px;
+    margin-top: -100px;
+}
+
+.Hero .hero-container1 .hero-info .linkbtn {
+    margin-top: 20px;
+    display: flex;
+}
+
+.Hero .hero-container1 .hero-info .linkbtn a {
+    text-decoration: none;
+    margin-right: 40px;
+    padding: 10px;
+    border-radius: 20px;
+    color: var(--text-color);
+    background: var(--primary-color);
+}  
+
+.Hero .hero-container1 .hero-info h2 {
+    font-size: 3.4rem;
+    text-align: center;
+}
+.Hero .hero-container1 .hero-info p {
+    text-align: center;
+}
+
+.Hero .hero-container2 .hero-img {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+}
+
+/* Plat Populaire Menu style ////////////// */
+.PlatPopu-Menu {
+    width: 90%;
+    height: 70vh;
+    margin: auto;
+    /* background: red; */
+}
+
+.PlatPopu-Menu .Menu-container {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.PlatPopu-Menu .Menu-container .Menu-CarteContainer {
+    width: 100%;
+    height: 90%;
+    /* background: blue; */
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: 100%;
+}
+
+.PlatPopu-Menu .Menu-container .Menu-CarteContainer .Menu-Carte {
+    /* background: yellowgreen; */
+    margin: 20px;
+    border: 2px solid var(--primary-color);
+    box-shadow: 3px 3px 5px black;
+    border-radius: 20px;
+    display: grid;
+    grid-template-columns: 100%;
+    grid-template-rows: 60% 40%;
+    overflow: hidden;
+}
+
+.Menu-Carte .Cart-descri {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.Menu-Carte .Cart-descri .Cart-detail {
+    width: 100%;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.Menu-Carte .Cart-descri .Cart-detail span {
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.Menu-Carte .Cart-descri p {
+    text-align: center;
+}
+
+.Menu-CarteContainer .Menu-Carte div img {
+    width: 100%;
+    height: 100%;
+    padding: 10px;
+    object-position: center;
+}
+
+/* A propos style css ////////////////////// */
+
+.About {
+    width: 90%;
+    height: 100vh;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: 100%;
+}
+
+.About .About-imgcontainer {
+    background: var(--primary-color);
+    margin: 20px;
+    border-radius: 48% 15% 20% 43% / 40% 30% 35% 18%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* animation: borderanim 5s ease forwards infinite; */
+}
+
+.About .About-descricontainer {
+    /* background: blue; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-left: 5px solid var(--primary-color);
+}
+
+.About .About-descricontainer .About-descri {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.About .About-descricontainer .About-descri h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.About .About-descricontainer .About-descri p {
+    text-align: center;
+    font-size: 1.2rem;
+}
+
+.About-descri a {
+    text-decoration: none;
+    margin-top: 20px;
+    padding: 10px;
+    background: var(--primary-color);
+    color: var(--text-color);
+    border-radius: 20px;
+}
+
+.About .About-descricontainer .About-descri .About-option {
+    /* background: red; */
+    padding: 10px;
+    margin-top: 30px;
+    width: 90%;
+    height: 30%;
+    display: grid;
+    gap: 20px;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+}
+
+.About-descri .About-option div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.3rem;
+    background: var(--background-color);
+    border-radius: 20px;
+    border: 2px solid var(--primary-color);
+    box-shadow: 3px 3px 5px black;
+}
+
+.About .About-imgcontainer .About-img {
+    position: relative;
+    background: var(--primary-color);
+    width: 80%;
+    height: 70%;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 20px solid var(--background-color);
+    /* box-shadow: 3px 3px 5px black; */
+}
+
+.About .About-imgcontainer .About-img img {
+    /* object-fit: cover; */
+    position: absolute;
+    bottom: 13px;
+    right: -18px;
+    border-bottom-right-radius: 20%;
+}
+
+/* Avis client style ///////////////////// */
+.Avis {
+    margin-top: 20px;
+    width: 90%;
+    height: 60vh;
+    /* background: red; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.Avis-container {
+    width: 100%;
+    height: 100%;
+    /* background: blue; */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.Avis-container h2 {
+    text-align: center;
+}
+
+.Avis-descriContainer {
+    padding: 20px;
+    width: 100%;
+    height: 75%;
+    /* background: yellow; */
+    gap: 20px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: 100%;
+}
+
+.Avis-descriContainer .Avis-descri {
+    padding: 10px;
+    border: 3px solid var(--primary-color);
+    border-radius: 20px / 20px;
+    background: rgba(255, 223, 134, 0.685);
+    box-shadow: 3px 3px 5px black;
+    /* background: black; */
+}
+
+.Avis-descri .imgbox {
+    width: 60px;
+    height: 60px;
+    border-radius: 50px;
+    overflow: hidden;
+    margin-bottom: 5px;
+}
+
+.Avis-descri .imgbox img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Contact style css //////////////////////// */
+
+.Contact {
+    width: 90%;
+    height: 70vh;
+    /* background: blue; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.Contact-box {
+    display: flex;
+    width: 70%;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    /* background: red; */
+    height: 100%;
+}
+
+.Contact-box h1 {
+    margin-bottom: 30px;
+}
+
+.Contact-box form {
+    margin-top: 20px;
+    /* background: yellowgreen; */
+    width: 90%;
+    height: 60%;
+    border-radius: 20px;
+    background: rgba(255, 223, 134, 0.685);
+    gap: 20px;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(4, 1fr);
+}
+
+.Contact-box form textarea {
+    outline: none;
+    border: 2px solid var(--primary-color);
+    padding: 10px;
+    border-radius: 20px;
+}
+
+.Contact-box form input {
+    outline: none;
+    border: 2px solid var(--primary-color);
+    padding: 10px;
+    border-radius: 20px;
+}
+
+.Contact-box form select {
+    outline: none;
+    border: 2px solid var(--primary-color);
+    padding: 10px;
+    border-radius: 20px;
+}
+
+.Contact-box form button {
+    width: 100%;
+    font-size: 1.1rem;
+    background: var(--primary-color);
+    border: none;
+    border-radius: 20px;
+    outline: none;
+    cursor: pointer;
+    /* height: 50px; */
+    margin-left: auto;
+    margin-right: auto;
+}
+/* Animation de le page ///////////////// */
+
+
+
+/* Responsive de la page///////////////////// */
+@media (min-width: 12px) and (max-width: 575.98px) {
+    body {
+        width: 100%;
+        height: auto;
+    }
+    
+    header {
+        width: 100%;
+        top: 0;
+        height: 50px;
+        box-shadow: 0 0 0;
+        border-radius: 0px;
+    }
+
+    header nav {
+        position: absolute;
+        top: -500px;
+        left: 0;
+        width: 100%;
+        height: auto;
+        flex-direction: column;
+        background: var(--background-color);
+    }
+
+    header nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .show-nav {
+        top: 50px;
+        transition: top 0.3s ease-in-out;
+        box-shadow: 0 3px 5px black;
+        padding: 10px 0;
+    }
+
+    header nav ul li {
+        margin-bottom: 10px;
+    }
+
+    header nav .reservbtn {
+        margin-bottom: 10px;
+    }
+
+    /* Hero Section Responsive /////// */
+
+    .Hero {
+        width: 100%;
+        height: auto;
+        flex-direction: column;
+        margin-top: 70px;
+    }
+
+    .Hero .hero-container1 {
+        width: 100%;
+        height: auto;
+    }
+
+    .Hero .hero-container2 {
+        width: 100%;
+        height: auto;
+        margin-top: 20px;
+    }
+
+    .Hero .hero-container1 .hero-info h2 {
+        font-size: 2.5rem;
+    }
+
+    .Hero .hero-container1 .hero-info {
+        margin-top: 50px;
+    }
+
+    .Hero .hero-container1 .hero-info .linkbtn {
+        /* flex-direction: column; */
+        justify-content: center;
+        align-items: center;
+    }
+
+    /* Plat Populaire Responsive */
+
+    .PlatPopu-Menu {
+        width: 100%;
+        height: auto;
+    }
+
+    .PlatPopu-Menu .Menu-container {
+        width: 100%;
+        height: auto;
+    }
+
+    .PlatPopu-Menu .Menu-container .Menu-CarteContainer {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(2, 1fr);
+        justify-content: center;
+    }
+
+    .Menu-Carte .Cart-descri .Cart-detail {
+        width: 100%;
+        height: 50%;
+    }
+
+    /* A propos responsive ////////////// */
+
+    .About {
+        width: 100%;
+        height: auto;
+        grid-template-columns: 100%;
+        grid-template-rows: repeat(2, auto);
+    }
+
+    .About .About-descricontainer {
+        border-left: none;
+        border-top: 5px solid var(--primary-color);
+    }
+
+    .About .About-imgcontainer {
+        margin: 20px auto;
+        width: 90%;
+        height: 500px;
+    }
+
+    .About .About-imgcontainer .About-img {
+        object-fit: cover;
+    }
+
+    .About .About-descricontainer .About-descri .About-option {
+        grid-template-columns: repeat(2, auto);
+        grid-template-rows: repeat(2, auto);
+        height: auto;
+    }
+
+    .About-descri .About-option div {
+        font-size: 1rem;
+        padding: 10px;
+    }
+
+    .About-descricontainer .About-descri p {
+        font-size: 1rem;
+        padding: 10px;
+        margin: auto;
+    }
+
+    /* Avis client responsive /////////// */
+    .Avis {
+        width: 100%;
+        height: auto;
+        margin-top: 50px;
+    }
+
+    .Avis-container .Avis-descriContainer {
+        grid-template-columns: 90%;
+        grid-template-rows: repeat(3, auto);
+        justify-content: center;
+        align-items: center;
+        height: auto;
+    }
+
+    /* Contact responsive /////////// */
+    .Contact {
+        width: 100%;
+        height: auto;
+        margin-top: 50px;
+    }
+
+    .Contact-box {
+        width: 100%;
+        height: auto;
+    }
+
+    .Contact-box p {
+        text-align: center;
+    }
+
+    .Contact-box form {
+        width: 100%;
+        height: auto;
+        grid-template-columns: 100%;
+        grid-template-rows: repeat(5, auto);
+    }
+    
+    .Contact-box form button {
+        padding: 10px;
+    }
+}    
+
+@media (min-width: 576px) and (max-width: 767.98px) {
+    /* Responsive styles for medium devices */
+    /* Header responsive */
+    header {
+        width: 100%;
+        top: 0;
+        height: 50px;
+        box-shadow: 0 0 0;
+        border-radius: 0px;
+    }
+
+    header nav {
+        display: none;
+    }
+
+    .Hero {
+        width: 100%;
+        height: auto;
+        flex-direction: column;
+        margin-top: 70px;
+    }
+
+    .Hero .hero-container1 {
+        width: 100%;
+        height: auto;
+    }
+
+    .Hero .hero-container2 {
+        width: 100%;
+        height: auto;
+        margin-top: 20px;
+    }
+
+    .Hero .hero-container1 .hero-info h2 {
+        font-size: 2.5rem;
+    }
+
+    .Hero .hero-container1 .hero-info {
+        margin-top: 50px;
+    }
+
+    .Hero .hero-container1 .hero-info .linkbtn {
+        /* flex-direction: column; */
+        justify-content: center;
+        align-items: center;
+    }
+
+    /* Plat Populaire Responsive */
+    .PlatPopu-Menu {
+        width: 100%;
+        height: auto;
+    }
+
+    .PlatPopu-Menu .Menu-container {
+        width: 100%;
+        height: auto;
+    }
+
+    .PlatPopu-Menu .Menu-container .Menu-CarteContainer {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(2, 1fr);
+        justify-content: center;
+    }
+
+    .Menu-Carte .Cart-descri .Cart-detail {
+        width: 100%;
+        height: 50%;
+    }
+
+    /* A propos responsive ////////////// */
+
+    .About {
+        width: 100%;
+        height: auto;
+        grid-template-columns: 100%;
+        grid-template-rows: repeat(2, auto);
+    }
+
+    .About .About-descricontainer {
+        border-left: none;
+        border-top: 5px solid var(--primary-color);
+    }
+
+    .About .About-imgcontainer {
+        margin: 20px auto;
+        width: 70%;
+        height: 500px;
+    }
+
+    .About .About-imgcontainer .About-img {
+        object-fit: cover;
+    }
+
+    .About .About-descricontainer .About-descri .About-option {
+        grid-template-columns: repeat(2, auto);
+        grid-template-rows: repeat(2, auto);
+        height: auto;
+    }
+
+    .About-descri .About-option div {
+        font-size: 1rem;
+        padding: 10px;
+    }
+
+    .About-descri .About-option div {
+        font-size: 1rem;
+        padding: 10px;
+    }
+    .About-descricontainer .About-descri p {
+        font-size: 1rem;
+        padding: 10px;
+        margin: auto;
+    }
+
+    /* Avis client responsive /////////// */
+    .Avis {
+        width: 100%;
+        height: auto;
+        margin-top: 50px;
+    }
+
+    .Avis-container .Avis-descriContainer {
+        grid-template-columns: 90%;
+        grid-template-rows: repeat(3, auto);
+        justify-content: center;
+        align-items: center;
+        height: auto;
+    }
+
+    /* Contact responsive /////////// */
+    .Contact {
+        width: 100%;
+        height: auto;
+        margin-top: 50px;
+    }
+
+    .Contact-box {
+        width: 100%;
+        height: auto;
+        margin-top: 20px;
+    }
+    .Contact-box p {
+        text-align: center;
+    }
+
+}
